@@ -12,7 +12,29 @@ To write a Python program to check whether the given number is **even** or **odd
 4. End the program.
 
 ## 🧾 Program
+```
+a = int(input("Enter an integer: "))
+
+if a % 2 == 0:
+    print("EVEN")
+else:
+    print("ODD")
+```
 
 ## Output
 
+```text
+Enter an integer: 4
+EVEN
+
+```
+
+```text
+Enter an integer: 7
+ODD
+
+```
+
 ## Result
+
+The Python program to check whether a given integer is even or odd using `if...else` conditional statements and the modulo operator (`%`) was written, executed, and verified successfully.
