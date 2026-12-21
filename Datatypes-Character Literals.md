@@ -7,18 +7,24 @@ To write a Python program that prints the characters `'T'` and `'a'` using chara
 1. Print the character `'T'`.
 2. Print the character `'a'`.
 
+
 ## 🧾 Program
-```
+
+```python
 print('T')
 print('a')
+
 ```
 
 ## Output
-```
+
+```text
 T
 a
+
 ```
 
 ## Result
-Here is the content you can paste into **Datatypes-Character Literals.md** matching the algorithm on the page:
+
+The Python program to print the characters `'T'` and `'a'` using character literals was written, executed, and verified successfully.
 
