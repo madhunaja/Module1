@@ -23,13 +23,13 @@ else:
 
 ## Output
 
-```text
+```
 Enter an integer: 4
 EVEN
 
 ```
 
-```text
+```
 Enter an integer: 7
 ODD
 
